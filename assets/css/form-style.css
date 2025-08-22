@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #13252f,#1E2F41,#4A7598);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+.container-form {
+    background: rgba(255, 255, 255, 0.15); /* transparan */
+    padding: 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    /* border: 1px solid rgba(255, 255, 255, 0.3); <-- HAPUS atau komentar */
+    width: 100%;
+    max-width: 500px;
+}
+
+
+.title h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #fffdfd;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #fffdfd;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="tel"],
+textarea,
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="tel"]:focus,
+textarea:focus {
+    border-color: #4a90e2;
+    outline: none;
+}
+
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.col-3 span,
+.col-6 span {
+    display: block;
+    margin-top: 5px;
+    color: white;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+input[type="file"] {
+    padding: 3px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #031ea6;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background:  #02167e;
+}
+
+.phone-group {
+    display: flex;
+}
+
+.phone-group span {
+    padding: 10px 12px;
+    background: #eee;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 6px 0 0 6px;
+    color: #555;
+    white-space: nowrap;
+}
+
+.phone-group input[type="tel"] {
+    flex: 1;
+    border-left: none;
+    border-radius: 0 6px 6px 0;
+}

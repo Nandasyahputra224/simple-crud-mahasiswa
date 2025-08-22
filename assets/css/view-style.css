@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f7f8;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-image: linear-gradient(to right, #13252f,#1E2F41,#4A7598);
+    color: white;
+    padding: 20px 40px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.container {
+    padding: 40px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: scroll;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+th {
+    text-align: center;
+    padding: 15px 20px;
+}
+
+td {
+    padding: 15px 20px;
+    text-align: left;
+}
+
+thead {
+    background-image: linear-gradient(to right,  #13252f,#1E2F41,#4A7598);
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.actions a {
+    text-decoration: none;
+    padding: 6px 12px;
+    margin-right: 6px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+}
+
+
+.edit-btn {
+    background-color:  #031ea6;
+}
+
+.delete-btn {
+    background-color: #db2c2a;
+}
+
+footer {
+    margin-top: 30px;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    color: #777;
+}
+
+tbody tr td:nth-child(1),
+td:nth-child(2),
+td:nth-child(4),
+td:nth-child(5),
+td:nth-child(7),
+td:nth-child(8) {
+    text-align: center;
+}
